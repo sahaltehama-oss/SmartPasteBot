@@ -5,7 +5,7 @@ from threading import Thread
 import os
 
 # الرمز السري الخاص بالبوت
-BOT_TOKEN = "8903046796:AAG_iPvo82Fb-t7C50-SI2TbabNh46-jtGo"
+BOT_TOKEN = 8903046796:AAG_iPvo82Fb-t7C5O-SI2TbabNh46-jtGo"
 
 # الملح السري (مطابق للتطبيق)
 SECRET_SALT = "SAHALTEHAMA_2024_SECURE"
